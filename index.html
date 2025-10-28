@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block vs Inline Elements</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            <a href="example.html">contact</a>
+        </nav>
+    </header>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+
+        .block-element-box {
+            border: 1px solid red;
+            margin-bottom: 5px;
+            padding: 5px;
+        }
+
+        .inline-element-box {
+            border: 1px solid blue;
+            margin: 2px;
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Understanding Block vs Inline Elements</h1>
+        <p>Using Semantic Tags & Including a Practice Form</p>
+
+        <h2>What are Block Elements?</h2>
+        <p>Block elements take up the full width available and always start on a new line.</p>
+        <p>Examples include: &lt;div&gt;, &lt;p&gt;, &lt;header&gt;</p>
+
+        <div class="block-element-box">This is a block-level div element.</div>
+        <p class="block-element-box">This is a block-level paragraph element.</p>
+
+        <h2>What are Inline Elements?</h2>
+        <p>Inline elements only take up as much width as necessary and do not start on a new line.</p>
+        <p>Examples include: &lt;span&gt;, &lt;a&gt;, &lt;strong&gt;</p>
+
+        <p>This is a paragraph with an inline <span class="inline-element-box">span element</span> inside.</p>
+        <p>This text contains <strong class="inline-element-box">inline strong text that flows in line.</strong></p>
+
+        <h2>Comparison</h2>
+        <p>Block elements stack vertically, while inline elements flow horizontally in the same line.</p>
+
+        <div class="block-element-box">block element</div>
+        <div class="block-element-box">block element</div>
+        <div class="block-element-box">block element</div>
+        <div class="block-element-box">block element</div>
+        <div class="block-element-box">block element</div>
+
+        <p>
+            <span class="inline-element-box">inline element</span>
+            <span class="inline-element-box">inline element</span>
+            <span class="inline-element-box">inline element</span>
+            <span class="inline-element-box">inline element</span>
+            <span class="inline-element-box">inline element</span>
+        </p>
+
+        <p>2025 Block vs Inline Elements Tutorial</p>
+    </div>
+</body>
+</html>
