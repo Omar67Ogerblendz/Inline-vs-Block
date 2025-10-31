@@ -1,0 +1,10 @@
+body {
+    background-color: #001763;
+    color: white;
+}
+#main-title {
+    text-decoration: underline;
+}
+.centered-heading {
+    text-align: center;
+}
